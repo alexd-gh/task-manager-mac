@@ -3,6 +3,13 @@
 Downloads are on [Releases](https://github.com/alexd-gh/task-manager-mac/releases). Update with
 `brew upgrade --cask win-task-manager`.
 
+## 1.27 — 2 December 2026 (build 123)
+
+- **New home:** downloads, documentation and issues moved from the Homebrew tap to
+  [alexd-gh/task-manager-mac](https://github.com/alexd-gh/task-manager-mac). Check for updates, About and Help ›
+  Task Manager on GitHub point there. The cask is still `alexd-gh/tap/win-task-manager`; the tap now holds casks only.
+- **License:** the copyright line names lxndrdndkv. The terms are unchanged, so nothing to accept again.
+
 ## 1.26 — 1 December 2026 (build 120)
 
 - **New app identifier** `com.region03.wintaskmanager` (was `local.alexd-gh.wintaskmanager`). Settings are copied

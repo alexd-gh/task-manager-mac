@@ -12,14 +12,14 @@ cask lives in the [alexd-gh/tap](https://github.com/alexd-gh/homebrew-tap) tap. 
 
 | | |
 |---|---|
-| Latest version | **1.26** (build 120), 1 December 2026 ([what's new](#whats-new-in-126)) |
+| Latest version | **1.27** (build 123), 2 December 2026 ([what's new](#whats-new-in-127)) |
 | Requires | macOS 14 Sonoma or later |
 | Runs on | Apple silicon and Intel (universal app) |
 | Price | Free for personal, non-commercial use in the United States ([license](#license)) |
 | Signing | Signed with a Developer ID and notarized by Apple (since 1.23) |
 | Author | [lxndrdndkv](https://github.com/lxndrdndkv) |
 
-[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-126) · [Features](#features) · [Screenshots](#screenshots) ·
+[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-127) · [Features](#features) · [Screenshots](#screenshots) ·
 [Permissions and privacy](#permissions-and-privacy) · [Known limits](#known-limits) · [License](#license) ·
 [Technical overview](docs/technical-overview.md) · [Release history](CHANGELOG.md)
 
@@ -65,7 +65,16 @@ unzip it and drag **Task Manager** to Applications.
   </tr>
 </table>
 
-## What's new in 1.26
+## What's new in 1.27
+
+Task Manager has a new home: this repository, with the downloads, documentation and issues. Nothing else changes.
+
+- **Check for updates, About and Help › Task Manager on GitHub** point here now.
+- **Homebrew stays the same:** the cask is still `alexd-gh/tap/win-task-manager`. The
+  [tap](https://github.com/alexd-gh/homebrew-tap) now holds only casks, so more apps can join it.
+- **The license** names lxndrdndkv as the copyright holder; the terms are unchanged, so there's nothing to accept again.
+
+### 1.26
 
 Task Manager has a new app identifier, `com.region03.wintaskmanager` (it was `local.alexd-gh.wintaskmanager`).
 Nothing looks different, and your settings come with it.
