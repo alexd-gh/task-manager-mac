@@ -48,6 +48,7 @@ by default.
 | Disk | Per-process bytes read and written (resource usage counters), shown as a rate |
 | Updates | GitHub's public `releases/latest` API for this repository, only when asked or when daily checks are on; the answer's ETag is kept so a repeat check doesn't count against GitHub's limit. Versions compare numerically (1.10 is newer than 1.9). A Homebrew install (found by its `Caskroom` folder) updates with `brew upgrade --cask` in Terminal; nothing is downloaded or installed by the app itself |
 | Network | Per-process traffic from macOS's `nettop` tool (there's no public per-process network API), read as one snapshot every ~5 seconds |
+| NPU and NPU memory | The I/O Registry lists Neural Engine connections, refreshed every five seconds. An open connection can be idle. macOS supplies no per-process engine percentage. Memory comes from the neural footprint in process resource usage. The page totals readable footprints, which can exclude other users without administrator access. |
 | GPU | Per-process GPU time from the graphics driver's registry entries (IOKit `IOAccelerator`), which works for every process without root |
 | Power usage and trend | Each process's energy counter (CPU energy, in nanojoules), turned into watts and mapped to Windows' words: under 0.1 W Very low, up to 5 W and more Very high; the trend is a 2-minute moving average |
 | Apps vs background processes | Whether a process is a running app with a Dock presence (AppKit's list of running apps); helpers are nested under their app |
@@ -73,7 +74,7 @@ rights, other users' and system processes show "—" in those columns.
 | Disks | One tile per physical drive from IOKit block storage drivers (bytes and operations read/written, busy time), with the volumes on each drive and their capacity |
 | Wi-Fi and Ethernet | Interface byte counters and addresses (`getifaddrs`), adapter names and types from System Configuration, and Wi-Fi details (signal, noise, channel, security, PHY mode) from CoreWLAN. The network name needs Location access because macOS requires it |
 | GPU | Utilization (overall, renderer/3D, tiler) and memory in use from the GPU driver's performance statistics in the IOKit registry |
-| NPU | **Undocumented**: Neural Engine energy from IOReport, shown as power. On some chips and macOS versions this reads 0, even as root (an M4 Max on macOS 27, checked under load); the tile then shows "—" and says so |
+| NPU | With advanced readings on, IOReport AF bandwidth histograms estimate activity from the fraction of samples above the lowest bin. The graph takes the busiest channel. Bandwidth sums the channels’ weighted bin limits after subtracting the floor. First-level interrupts can occur several times per request. When histograms are unavailable, the graph falls back to power if the Neural Engine energy counter works. Tested on M4 Max with macOS 27.2. |
 | Battery | The smart battery's registry entry (charge, capacity and health, cycle count, voltage, current, power adapter), and the charge history that macOS keeps in its power management log (`pmset`) |
 | Temperatures | **Undocumented**: the HID temperature sensors that macOS itself reads |
 

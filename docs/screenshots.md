@@ -55,6 +55,18 @@ Utilization, the 3D (renderer) and tiler engines, and shared GPU memory.
 
 ![Performance: GPU](images/performance-gpu.jpg)
 
+### Neural Engine activity
+
+With **Show advanced readings** enabled, select **Performance → NPU**. This example uses a local Vision workload
+on an M4 Max. The preview includes only the demonstration process for privacy. In the app, the list shows all
+detected connections and the memory total includes every readable process. An open connection can be idle.
+
+Activity estimates how often the Neural Engine moves data above the lowest bandwidth range. Work that fits in
+cache can look quieter. Apple Intelligence features can also run on Apple’s servers. When activity is unavailable,
+the graph uses power if macOS reports it.
+
+![Neural Engine activity and bandwidth during a Vision workload](images/npu-activity.png)
+
 ### Battery
 
 On Macs with a battery: the charge over 24 hours or 10 days (shaded while plugged in), battery used per hour,
@@ -140,11 +152,6 @@ The memory composition bar becomes an LED strip with a colour per type.
 ![Extended graphs: Wi-Fi](images/extended-performance-wifi.jpg)
 
 ![Extended graphs: GPU](images/extended-performance-gpu.jpg)
-
-The NPU tile (Show advanced readings) shows Neural Engine power. On this Mac macOS gives no reading, not even to
-administrators, and the page says so.
-
-![Extended graphs: NPU](images/extended-performance-npu.jpg)
 
 The battery's charge history, hourly use and power all glow too.
 

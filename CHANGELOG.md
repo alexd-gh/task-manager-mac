@@ -3,6 +3,18 @@
 Downloads are on [Releases](https://github.com/alexd-gh/task-manager-mac/releases). Update with
 `brew upgrade --cask win-task-manager`.
 
+## 1.28 — 4 December 2026 (build 127)
+
+Enable **Show advanced readings** in Settings and open **Performance → NPU** to see the last minute of Neural
+Engine activity, estimated memory bandwidth and interrupts per second. Activity measures time with memory traffic
+above the lowest reported range. On Macs without that reading, Task Manager shows power when available.
+
+- **Summary** can show the NPU graph alongside CPU, memory and GPU.
+- **Processes and Details** have two optional columns. Right-click a column heading to enable **NPU** and **NPU memory**.
+  “In use” means a process has an open connection, which can be idle. The administrator helper extends memory
+  readings to other users’ processes. Both columns work with advanced readings off.
+- **About → What's new** now leaves out internal changes such as planning and release bookkeeping.
+
 ## 1.27 — 2 December 2026 (build 123)
 
 - **New home:** downloads, documentation and issues moved from the Homebrew tap to

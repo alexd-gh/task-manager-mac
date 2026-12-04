@@ -12,14 +12,14 @@ cask lives in the [alexd-gh/tap](https://github.com/alexd-gh/homebrew-tap) tap. 
 
 | | |
 |---|---|
-| Latest version | **1.27** (build 123), 2 December 2026 ([what's new](#whats-new-in-127)) |
+| Latest version | **1.28** (build 127), 4 December 2026 ([what's new](#whats-new-in-128)) |
 | Requires | macOS 14 Sonoma or later |
 | Runs on | Apple silicon and Intel (universal app) |
 | Price | Free for personal, non-commercial use in the United States ([license](#license)) |
 | Signing | Signed with a Developer ID and notarized by Apple (since 1.23) |
 | Author | [lxndrdndkv](https://github.com/lxndrdndkv) |
 
-[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-127) · [Features](#features) · [Screenshots](#screenshots) ·
+[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-128) · [Features](#features) · [Screenshots](#screenshots) ·
 [Permissions and privacy](#permissions-and-privacy) · [Known limits](#known-limits) · [License](#license) ·
 [Technical overview](docs/technical-overview.md) · [Release history](CHANGELOG.md)
 
@@ -65,7 +65,21 @@ unzip it and drag **Task Manager** to Applications.
   </tr>
 </table>
 
-## What's new in 1.27
+## What's new in 1.28
+
+Enable **Show advanced readings** in Settings and open **Performance → NPU** to see the last minute of Neural
+Engine activity, estimated memory bandwidth and interrupts per second. Activity measures time with memory traffic
+above the lowest reported range. On Macs without that reading, Task Manager shows power when available.
+
+- **Summary** can show the NPU graph alongside CPU, memory and GPU.
+- **Processes and Details** have two optional columns. Right-click a column heading to enable **NPU** and **NPU memory**.
+  “In use” means a process has an open connection, which can be idle. The administrator helper extends memory
+  readings to other users’ processes. Both columns work with advanced readings off.
+- **About → What's new** now leaves out internal changes such as planning and release bookkeeping.
+
+[See the NPU page under load](docs/screenshots.md#neural-engine-activity).
+
+### 1.27
 
 Task Manager has a new home: this repository, with the downloads, documentation and issues. Nothing else changes.
 
@@ -350,7 +364,7 @@ Switched on in Settings, an **Advanced** section adds pages that Windows Task Ma
 - **Menu bar icon** with live CPU use, a floating **graph summary** window (a vertical list or a horizontal strip,
   with opacity and a choice of graphs) and a compact **Fewer details** window.
 - **Extended graphs**: an optional graph style with smooth glowing curves coloured by level and LED meters.
-- **Show advanced readings**: CPU clock speed, Neural Engine (NPU) power, temperatures and "Not responding" status.
+- **Show advanced readings**: CPU clock speed, Neural Engine (NPU) activity and bandwidth or power, temperatures and "Not responding" status.
 - **Administrator helper** (since 1.25): approve it once and every process shows its numbers and can be ended,
   without a password each time. Without it, **Restart as administrator** (File menu) does the same for one session.
   Ending a critical system process asks first.
