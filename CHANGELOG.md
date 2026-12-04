@@ -37,7 +37,7 @@ Downloads are on [Releases](https://github.com/alexd-gh/task-manager-mac/release
   once more for Location, and Open at login or Control-Shift-Escape may need switching off and on in Settings.
 - **Force quit asks first:** the Not responding row's button says Force quit and asks before closing the app.
 - **Two copies of one app** each get their own row, so a frozen second copy shows in the Not responding group.
-- **Safer Restart as administrator, Find open file, Connections and screenshot Copy** (code review fixes).
+- **Safer Restart as administrator, Find open file, Connections and screenshot Copy.**
 
 ## 1.22 — 30 November 2026 (build 101)
 

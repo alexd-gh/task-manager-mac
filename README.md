@@ -111,7 +111,7 @@ password ([screenshots](docs/screenshots.md#administrator-helper-125)).
 
 ### 1.24
 
-Safety fixes from a second code review; nothing looks different.
+More safety fixes; nothing looks different.
 
 - **Actions reach only the process you saw.** If an app quits and a new process gets its process ID before the list
   refreshes, End task, Force quit, Efficiency mode, priority and process samples now refuse instead of acting on the
@@ -183,7 +183,7 @@ A frozen app goes to the top, and the graph summary can be a slim strip
 
 ### 1.18
 
-Screenshots from the menus, a new license, and the last round of code-review fixes
+Screenshots from the menus, a new license, and the last round of safety fixes
 ([screenshots](docs/screenshots.md#screenshots-of-any-page-118)).
 
 - **Screenshots of any page.** File › Screenshot and the menu bar icon's Screenshot menu save or copy a picture of
@@ -205,7 +205,7 @@ Screenshots from the menus, a new license, and the last round of code-review fix
 
 ### 1.17
 
-More fixes from the code review ([screenshots](docs/screenshots.md#administrator-copy-acts-for-you-117)).
+More safety fixes ([screenshots](docs/screenshots.md#administrator-copy-acts-for-you-117)).
 
 - **Restart as administrator works for you.** The administrator copy now acts for your account, not root's:
   Services and Startup apps list and change your own agents (before, they were empty there), Installed apps' Open
@@ -224,7 +224,7 @@ More fixes from the code review ([screenshots](docs/screenshots.md#administrator
 
 ### 1.16
 
-Safety fixes from a code review; nothing looks different.
+Safety fixes; nothing looks different.
 
 - **Actions reach only the process you chose.** End task, End process tree, Efficiency mode, priority and process
   samples remember which process you picked. If it quits and macOS gives its ID to a new process, for example while
