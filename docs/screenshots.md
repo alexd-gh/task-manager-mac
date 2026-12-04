@@ -58,8 +58,8 @@ Utilization, the 3D (renderer) and tiler engines, and shared GPU memory.
 ### Neural Engine activity
 
 With **Show advanced readings** enabled, select **Performance → NPU**. This example uses a local Vision workload
-on an M4 Max. The preview includes only the demonstration process for privacy. In the app, the list shows all
-detected connections and the memory total includes every readable process. An open connection can be idle.
+on an M4 Max. The list shows every process with a Neural Engine connection, largest NPU memory first; an open
+connection can be idle. Memory for other users' processes needs the administrator helper.
 
 Activity estimates how often the Neural Engine moves data above the lowest bandwidth range. Work that fits in
 cache can look quieter. Apple Intelligence features can also run on Apple’s servers. When activity is unavailable,
@@ -234,8 +234,8 @@ minimum and maximum since the last reset. Copy or save as CSV.
 
 ### Apple silicon
 
-The chip's layout: each CPU cluster with its cores, clock and activity, the GPU's clock and power, the media engine
-and power per block. Only on Apple silicon Macs; an Intel Mac leaves this page out.
+The chip's layout: each CPU cluster with its cores, clock and activity, the GPU's clock and power, the Neural
+Engine's activity (with Show advanced readings), the media engine and power per block. Only on Apple silicon Macs; an Intel Mac leaves this page out.
 
 ![Advanced: Apple silicon](images/advanced-apple-silicon.jpg)
 

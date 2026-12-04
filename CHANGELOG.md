@@ -3,6 +3,18 @@
 Downloads are on [Releases](https://github.com/alexd-gh/task-manager-mac/releases). Update with
 `brew upgrade --cask win-task-manager`.
 
+## 1.29 — 4 December 2026 (build 129)
+
+Fixes and polish for the Neural Engine readings added in 1.28.
+
+- **No stray 0 W:** on Macs whose Neural Engine energy counter doesn't report, the NPU page and Power and frequency
+  no longer show "0 W" next to a busy Neural Engine.
+- **NPU page:** laid out like the GPU page, with whole-number activity, the meter in the Extended graphs style, and
+  the processes using the Neural Engine in view, largest NPU memory first.
+- **Graph timing:** the NPU graph follows the update speed like the CPU and GPU graphs beside it.
+- **Apple silicon:** a Neural Engine card with activity, memory bandwidth, interrupts and connected processes, and
+  the chip summary lists the Neural Engine's cores.
+
 ## 1.28 — 4 December 2026 (build 127)
 
 Enable **Show advanced readings** in Settings and open **Performance → NPU** to see the last minute of Neural

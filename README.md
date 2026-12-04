@@ -12,14 +12,14 @@ cask lives in the [alexd-gh/tap](https://github.com/alexd-gh/homebrew-tap) tap. 
 
 | | |
 |---|---|
-| Latest version | **1.28** (build 127), 4 December 2026 ([what's new](#whats-new-in-128)) |
+| Latest version | **1.29** (build 129), 4 December 2026 ([what's new](#whats-new-in-129)) |
 | Requires | macOS 14 Sonoma or later |
 | Runs on | Apple silicon and Intel (universal app) |
 | Price | Free for personal, non-commercial use in the United States ([license](#license)) |
 | Signing | Signed with a Developer ID and notarized by Apple (since 1.23) |
 | Author | [lxndrdndkv](https://github.com/lxndrdndkv) |
 
-[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-128) · [Features](#features) · [Screenshots](#screenshots) ·
+[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-129) · [Features](#features) · [Screenshots](#screenshots) ·
 [Permissions and privacy](#permissions-and-privacy) · [Known limits](#known-limits) · [License](#license) ·
 [Technical overview](docs/technical-overview.md) · [Release history](CHANGELOG.md)
 
@@ -65,7 +65,21 @@ unzip it and drag **Task Manager** to Applications.
   </tr>
 </table>
 
-## What's new in 1.28
+## What's new in 1.29
+
+Fixes and polish for the Neural Engine readings added in 1.28.
+
+- **No stray 0 W:** on Macs whose Neural Engine energy counter doesn't report, the NPU page and Power and frequency
+  no longer show "0 W" next to a busy Neural Engine.
+- **NPU page:** laid out like the GPU page, with whole-number activity, the meter in the Extended graphs style, and
+  the processes using the Neural Engine in view, largest NPU memory first.
+- **Graph timing:** the NPU graph follows the update speed like the CPU and GPU graphs beside it.
+- **Apple silicon:** a Neural Engine card with activity, memory bandwidth, interrupts and connected processes, and
+  the chip summary lists the Neural Engine's cores.
+
+[See the NPU page under load](docs/screenshots.md#neural-engine-activity).
+
+### 1.28
 
 Enable **Show advanced readings** in Settings and open **Performance → NPU** to see the last minute of Neural
 Engine activity, estimated memory bandwidth and interrupts per second. Activity measures time with memory traffic
