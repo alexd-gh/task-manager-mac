@@ -12,14 +12,14 @@ cask lives in the [alexd-gh/tap](https://github.com/alexd-gh/homebrew-tap) tap. 
 
 | | |
 |---|---|
-| Latest version | **1.30** (build 136), 8 December 2026 ([what's new](#whats-new-in-130)) |
+| Latest version | **1.31** (build 138), 8 December 2026 ([what's new](#whats-new-in-131)) |
 | Requires | macOS 14 Sonoma or later |
 | Runs on | Apple silicon and Intel (universal app) |
 | Price | Free for personal, non-commercial use in the United States ([license](#license)) |
 | Signing | Signed with a Developer ID and notarized by Apple (since 1.23) |
 | Author | [lxndrdndkv](https://github.com/lxndrdndkv) |
 
-[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-130) · [Features](#features) · [Screenshots](#screenshots) ·
+[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-131) · [Features](#features) · [Screenshots](#screenshots) ·
 [Permissions and privacy](#permissions-and-privacy) · [Known limits](#known-limits) · [License](#license) ·
 [Technical overview](docs/technical-overview.md) · [Release history](CHANGELOG.md)
 
@@ -65,7 +65,22 @@ unzip it and drag **Task Manager** to Applications.
   </tr>
 </table>
 
-## What's new in 1.30
+## What's new in 1.31
+
+- **Showcase look at full glow:** Saturation and Visual bloom now go to 11, the most, and the Showcase look also
+  turns on full account names on the Users page and history for all processes in App history.
+- **Offered at first launch:** right after the license, Task Manager asks once whether to turn the Showcase look on.
+  If you're updating, you'll see the offer once at the next launch. Either way, the switch stays in Settings ›
+  Graphs and readings.
+
+<table>
+  <tr>
+    <td width="34%"><a href="docs/screenshots.md#showcase-look"><img src="docs/images/showcase-offer.jpg" alt="The Showcase look offer after the license"></a><br><sub>The offer after the license</sub></td>
+    <td width="66%"><a href="docs/screenshots.md#showcase-look"><img src="docs/images/showcase-settings.jpg" alt="Settings: Showcase look on"></a><br><sub>Settings › Showcase look</sub></td>
+  </tr>
+</table>
+
+### 1.30
 
 - **Showcase look:** one switch in Settings › Graphs and readings turns on the most polished look Task Manager has:
   Extended graphs with more glow and colour, HDR on screens that support it, the dark theme, faster updates, a graph

@@ -117,11 +117,16 @@ Graphs and readings, Administrator, Screenshots, and Updates and about.
 
 ### Showcase look
 
-Settings › Graphs and readings › **Showcase look** turns on the most polished look in one step: Extended graphs with
-more saturation and bloom, HDR on screens that support it, the dark theme, High update speed, a graph per CPU core
-with kernel times, memory composition, and advanced readings and pages. HDR is left alone without an HDR screen, and
-motion and speed with Accessibility › Reduce Motion on. Turning it off puts back exactly the settings you had. If you
-change one of them while it's on, the card says **Partly on** and offers **Restore my settings**.
+Settings › Graphs and readings › **Showcase look** turns on the most polished look in one step: Extended graphs at
+full saturation and bloom (11), HDR on screens that support it, the dark theme, High update speed, a graph per CPU
+core with kernel times, memory composition, advanced readings and pages, full account names and history for all
+processes. HDR is left alone without an HDR screen, and motion and speed with Accessibility › Reduce Motion on.
+Turning it off puts back exactly the settings you had. If you change one of them while it's on, the card says
+**Partly on** and offers **Restore my settings**.
+
+Right after the license, Task Manager offers it once (since 1.31; updated copies ask once at the next launch):
+
+<img src="images/showcase-offer.jpg" alt="Turn on the Showcase look? Not Now or Turn On" width="260">
 
 ![Settings: Showcase look on, with the Extended graphs options it set](images/showcase-settings.jpg)
 

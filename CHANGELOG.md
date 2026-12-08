@@ -3,6 +3,14 @@
 Downloads are on [Releases](https://github.com/alexd-gh/task-manager-mac/releases). Update with
 `brew upgrade --cask win-task-manager`.
 
+## 1.31 — 8 December 2026 (build 138)
+
+- **Showcase look at full glow:** Saturation and Visual bloom now go to 11, the most, and the Showcase look also
+  turns on full account names on the Users page and history for all processes in App history.
+- **Offered at first launch:** right after the license, Task Manager asks once whether to turn the Showcase look on.
+  If you're updating, you'll see the offer once at the next launch. Either way, the switch stays in Settings ›
+  Graphs and readings.
+
 ## 1.30 — 8 December 2026 (build 136)
 
 - **Showcase look:** one switch in Settings › Graphs and readings turns on the most polished look Task Manager has:
