@@ -3,6 +3,19 @@
 Downloads are on [Releases](https://github.com/alexd-gh/task-manager-mac/releases). Update with
 `brew upgrade --cask win-task-manager`.
 
+## 1.30 — 8 December 2026 (build 136)
+
+- **Showcase look:** one switch in Settings › Graphs and readings turns on the most polished look Task Manager has:
+  Extended graphs with more glow and colour, HDR on screens that support it, the dark theme, faster updates, a graph
+  per CPU core with kernel times, memory composition, and advanced readings and pages. Turn it off and your own
+  settings come back exactly as they were. Change one of them while it's on and the card says **Partly on**, with
+  **Restore my settings** to go back.
+- **Settings grouped by type:** General, Window, Keyboard, Pages, Graphs and readings, Administrator, Screenshots,
+  and Updates and about, instead of a long "Other options" list. Nothing was changed or reset.
+- **Reduce Motion:** with Accessibility › Reduce Motion on, Extended graphs no longer slide and ease.
+- **Other users' processes:** the note at the bottom of Settings now matches the administrator helper's state, so it
+  no longer asks for administrator rights while the helper already shows their numbers.
+
 ## 1.29 — 4 December 2026 (build 129)
 
 Fixes and polish for the Neural Engine readings added in 1.28.

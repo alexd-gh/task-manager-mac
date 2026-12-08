@@ -12,14 +12,14 @@ cask lives in the [alexd-gh/tap](https://github.com/alexd-gh/homebrew-tap) tap. 
 
 | | |
 |---|---|
-| Latest version | **1.29** (build 129), 4 December 2026 ([what's new](#whats-new-in-129)) |
+| Latest version | **1.30** (build 136), 8 December 2026 ([what's new](#whats-new-in-130)) |
 | Requires | macOS 14 Sonoma or later |
 | Runs on | Apple silicon and Intel (universal app) |
 | Price | Free for personal, non-commercial use in the United States ([license](#license)) |
 | Signing | Signed with a Developer ID and notarized by Apple (since 1.23) |
 | Author | [lxndrdndkv](https://github.com/lxndrdndkv) |
 
-[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-129) · [Features](#features) · [Screenshots](#screenshots) ·
+[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-130) · [Features](#features) · [Screenshots](#screenshots) ·
 [Permissions and privacy](#permissions-and-privacy) · [Known limits](#known-limits) · [License](#license) ·
 [Technical overview](docs/technical-overview.md) · [Release history](CHANGELOG.md)
 
@@ -65,7 +65,27 @@ unzip it and drag **Task Manager** to Applications.
   </tr>
 </table>
 
-## What's new in 1.29
+## What's new in 1.30
+
+- **Showcase look:** one switch in Settings › Graphs and readings turns on the most polished look Task Manager has:
+  Extended graphs with more glow and colour, HDR on screens that support it, the dark theme, faster updates, a graph
+  per CPU core with kernel times, memory composition, and advanced readings and pages. Turn it off and your own
+  settings come back exactly as they were. Change one of them while it's on and the card says **Partly on**, with
+  **Restore my settings** to go back.
+- **Settings grouped by type:** General, Window, Keyboard, Pages, Graphs and readings, Administrator, Screenshots,
+  and Updates and about, instead of a long "Other options" list. Nothing was changed or reset.
+- **Reduce Motion:** with Accessibility › Reduce Motion on, Extended graphs no longer slide and ease.
+- **Other users' processes:** the note at the bottom of Settings now matches the administrator helper's state, so it
+  no longer asks for administrator rights while the helper already shows their numbers.
+
+<table>
+  <tr>
+    <td width="50%"><a href="docs/screenshots.md#showcase-look"><img src="docs/images/showcase-settings.jpg" alt="Settings: Showcase look on"></a><br><sub>Settings › Showcase look</sub></td>
+    <td width="50%"><a href="docs/screenshots.md#showcase-look"><img src="docs/images/showcase-performance.jpg" alt="Performance with the Showcase look"></a><br><sub>Performance with the Showcase look</sub></td>
+  </tr>
+</table>
+
+### 1.29
 
 Fixes and polish for the Neural Engine readings added in 1.28.
 
@@ -352,7 +372,7 @@ port and background Disk space scans. Every change is in the [release history](C
 | **Users** | Each signed-in user, including remote sessions, plus grouped system accounts | Process actions, sign out |
 | **Details** | Every process, with open handles split into files, sockets and pipes (hover for the breakdown), and optional columns such as architecture, CPU time, peak memory, disk read/written, GPU, elevated, parent PID and start time | End task or process tree, set priority, efficiency mode, process sample, properties with Network and Files tabs |
 | **Services** | launchd services: your agents (User) and system daemons (System), with PID, description and state | Start, stop, restart |
-| **Settings** | Theme, start page, update speed, open at login, always on top, menu bar icon, hide when minimized, Control-Shift-Escape, graph style, advanced readings and pages, update checks | — |
+| **Settings** | Theme, start page, update speed, open at login, always on top, menu bar icon, hide when minimized, Control-Shift-Escape, graph style, Showcase look, advanced readings and pages, update checks | — |
 
 ### Advanced pages
 
@@ -455,7 +475,7 @@ grey bars.
   </tr>
   <tr>
     <td><a href="docs/screenshots.md#about-and-license"><img src="docs/images/about.jpg" alt="About Task Manager"></a><br><sub>About</sub></td>
-    <td><a href="docs/screenshots.md#settings"><img src="docs/images/settings-other.jpg" alt="Settings: other options"></a><br><sub>Settings: other options</sub></td>
+    <td><a href="docs/screenshots.md#showcase-look"><img src="docs/images/showcase-settings.jpg" alt="Settings: Graphs and readings"></a><br><sub>Settings: Graphs and readings</sub></td>
     <td><a href="docs/screenshots.md#about-and-license"><img src="docs/images/about-license.jpg" alt="License"></a><br><sub>License</sub></td>
   </tr>
   <tr>
@@ -477,7 +497,7 @@ grey bars.
 
 ### With Extended graphs
 
-The same app with Settings › Extended graphs on: glowing curves coloured by level, LED meters, status lights and
+The same app with Settings › Graphs and readings › Extended graphs on: glowing curves coloured by level, LED meters, status lights and
 level bars on every page. All of them are in the [tour](docs/screenshots.md#extended-graphs).
 
 <table>

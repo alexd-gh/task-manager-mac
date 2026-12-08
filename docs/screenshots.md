@@ -110,20 +110,32 @@ and Restart; with the administrator helper on, system services change without a 
 
 ## Settings
 
-Theme, start page, update speed, open at login, administrator mode and window behaviour…
+Settings is grouped by type: General (theme, start page, update speed, open at login), Window, Keyboard, Pages,
+Graphs and readings, Administrator, Screenshots, and Updates and about.
 
-![Settings: general and window management](images/settings.jpg)
+![Settings: General and Window](images/settings.jpg)
 
-…and the other options: account names, history for all processes, advanced readings, Extended graphs and the
-Advanced pages.
+### Showcase look
 
-![Settings: other options and About](images/settings-other.jpg)
+Settings › Graphs and readings › **Showcase look** turns on the most polished look in one step: Extended graphs with
+more saturation and bloom, HDR on screens that support it, the dark theme, High update speed, a graph per CPU core
+with kernel times, memory composition, and advanced readings and pages. HDR is left alone without an HDR screen, and
+motion and speed with Accessibility › Reduce Motion on. Turning it off puts back exactly the settings you had. If you
+change one of them while it's on, the card says **Partly on** and offers **Restore my settings**.
+
+![Settings: Showcase look on, with the Extended graphs options it set](images/showcase-settings.jpg)
+
+The Performance page with the Showcase look: a glowing graph per logical processor with the kernel-time line, the
+LED meter, and CPU speed per cluster and temperature from advanced readings.
+
+![Performance: CPU with the Showcase look](images/showcase-performance.jpg)
 
 ## Extended graphs
 
-An optional style for the whole app, switched on in Settings › Extended graphs. Graphs become smooth glowing curves
+An optional style for the whole app, switched on in Settings › Graphs and readings › Extended graphs (or with the
+[Showcase look](#showcase-look)). Graphs become smooth glowing curves
 coloured by level (green when quiet, through yellow, to red when busy), with LED meters, a "now" marker at the right
-edge and smooth motion between updates. Pages without graphs get glowing values, level bars and status lights.
+edge and smooth motion between updates (held still while Accessibility › Reduce Motion is on). Pages without graphs get glowing values, level bars and status lights.
 Saturation, visual bloom, HDR (brighter than white on HDR and XDR displays) and smooth motion are adjustable.
 
 The screenshots in this section also have **Show advanced readings** on, which adds CPU speed per cluster,
