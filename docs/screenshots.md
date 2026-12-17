@@ -493,7 +493,8 @@ Connections opens Advanced › Connections filtered to this process.
 ![Properties › Network](images/properties-network.jpg)
 
 The **Files** tab lists every open file, folder, device, pipe and socket with its access and size, filtered by kind.
-Here most paths are inside the user's home folder, so they're covered.
+The kind filters stay on one line: in a narrower window they get tighter, and only in a very narrow one does the row
+scroll sideways (1.32).
 
 ![Properties › Files](images/properties-files.jpg)
 

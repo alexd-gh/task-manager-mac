@@ -12,14 +12,14 @@ cask lives in the [alexd-gh/tap](https://github.com/alexd-gh/homebrew-tap) tap. 
 
 | | |
 |---|---|
-| Latest version | **1.31** (build 138), 8 December 2026 ([what's new](#whats-new-in-131)) |
+| Latest version | **1.32** (build 141), 16 December 2026 ([what's new](#whats-new-in-132)) |
 | Requires | macOS 14 Sonoma or later |
 | Runs on | Apple silicon and Intel (universal app) |
 | Price | Free for personal, non-commercial use in the United States ([license](#license)) |
 | Signing | Signed with a Developer ID and notarized by Apple (since 1.23) |
 | Author | [lxndrdndkv](https://github.com/lxndrdndkv) |
 
-[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-131) · [Features](#features) · [Screenshots](#screenshots) ·
+[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-132) · [Features](#features) · [Screenshots](#screenshots) ·
 [Permissions and privacy](#permissions-and-privacy) · [Known limits](#known-limits) · [License](#license) ·
 [Technical overview](docs/technical-overview.md) · [Release history](CHANGELOG.md)
 
@@ -65,7 +65,15 @@ unzip it and drag **Task Manager** to Applications.
   </tr>
 </table>
 
-## What's new in 1.31
+## What's new in 1.32
+
+- **Files tab fits a narrow window:** in Properties › Files, the type filters (Files, Folders, Devices, Pipes,
+  Sockets, Other) stay on one line. When space is short they get tighter and the path filter gets narrower; only in a
+  very narrow window does the row scroll sideways.
+
+<a href="docs/screenshots.md#open-handles-12-14"><img src="docs/images/properties-files.jpg" alt="Properties › Files with the type filters on one line" width="66%"></a>
+
+### 1.31
 
 - **Showcase look at full glow:** Saturation and Visual bloom now go to 11, the most, and the Showcase look also
   turns on full account names on the Users page and history for all processes in App history.

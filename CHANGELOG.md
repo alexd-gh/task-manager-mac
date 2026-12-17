@@ -3,6 +3,12 @@
 Downloads are on [Releases](https://github.com/alexd-gh/task-manager-mac/releases). Update with
 `brew upgrade --cask win-task-manager`.
 
+## 1.32 — 16 December 2026 (build 141)
+
+- **Files tab fits a narrow window:** in Properties › Files, the type filters (Files, Folders, Devices, Pipes,
+  Sockets, Other) no longer wrap onto two lines. When space is short they get tighter and the path filter gets
+  narrower; only in a very narrow window does the row scroll sideways.
+
 ## 1.31 — 8 December 2026 (build 138)
 
 - **Showcase look at full glow:** Saturation and Visual bloom now go to 11, the most, and the Showcase look also
