@@ -486,7 +486,8 @@ colour-by-level glow.
 
 ### Open handles (1.2, 1.4)
 
-Properties (⌘I on Details, or right-click › Properties) has a **Network** tab: every socket the process has open,
+Properties (⌘I on Details, double-click a process, or right-click › Properties; drag its edges to resize it) has a
+**Network** tab: every socket the process has open,
 with protocol, local and remote address, state and traffic. With Advanced pages on, Show in
 Connections opens Advanced › Connections filtered to this process.
 

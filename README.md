@@ -12,14 +12,14 @@ cask lives in the [alexd-gh/tap](https://github.com/alexd-gh/homebrew-tap) tap. 
 
 | | |
 |---|---|
-| Latest version | **1.32** (build 141), 16 December 2026 ([what's new](#whats-new-in-132)) |
+| Latest version | **1.33** (build 144), 17 December 2026 ([what's new](#whats-new-in-133)) |
 | Requires | macOS 14 Sonoma or later |
 | Runs on | Apple silicon and Intel (universal app) |
 | Price | Free for personal, non-commercial use in the United States ([license](#license)) |
 | Signing | Signed with a Developer ID and notarized by Apple (since 1.23) |
 | Author | [lxndrdndkv](https://github.com/lxndrdndkv) |
 
-[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-132) · [Features](#features) · [Screenshots](#screenshots) ·
+[Install](#install) · [First launch](#first-launch) · [What's new](#whats-new-in-133) · [Features](#features) · [Screenshots](#screenshots) ·
 [Permissions and privacy](#permissions-and-privacy) · [Known limits](#known-limits) · [License](#license) ·
 [Technical overview](docs/technical-overview.md) · [Release history](CHANGELOG.md)
 
@@ -65,7 +65,14 @@ unzip it and drag **Task Manager** to Applications.
   </tr>
 </table>
 
-## What's new in 1.32
+## What's new in 1.33
+
+- **Double-click for Properties:** double-clicking a process on the Processes or Users page opens its Properties, as
+  on Details. A group row, such as an app with several processes, still expands instead.
+- **Resizable Properties:** drag the Properties window's edges to make it wider for long paths or, on the Network
+  and Files tabs, taller for more rows. It still opens at its usual size.
+
+### 1.32
 
 - **Files tab fits a narrow window:** in Properties › Files, the type filters (Files, Folders, Devices, Pipes,
   Sockets, Other) stay on one line. When space is short they get tighter and the path filter gets narrower; only in a

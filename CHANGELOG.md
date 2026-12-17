@@ -3,6 +3,13 @@
 Downloads are on [Releases](https://github.com/alexd-gh/task-manager-mac/releases). Update with
 `brew upgrade --cask win-task-manager`.
 
+## 1.33 — 17 December 2026 (build 144)
+
+- **Double-click for Properties:** double-clicking a process on the Processes or Users page opens its Properties, as
+  on Details. A group row, such as an app with several processes, still expands instead.
+- **Resizable Properties:** drag the Properties window's edges to make it wider for long paths or, on the Network
+  and Files tabs, taller for more rows. It still opens at its usual size.
+
 ## 1.32 — 16 December 2026 (build 141)
 
 - **Files tab fits a narrow window:** in Properties › Files, the type filters (Files, Folders, Devices, Pipes,
