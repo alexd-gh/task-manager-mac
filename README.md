@@ -374,7 +374,8 @@ Safety fixes; nothing looks different.
 
 - **License version 2.** Liability is now capped at US $1 in direct damages instead of excluded outright. New
   clauses cover sensitive information in what you save or copy, no data collection, no support, California law and
-  your consumer rights. It's still free to use, also commercially ([summary](#license)). Everyone is asked once to
+  your consumer rights. It was still free to use, also commercially, until version 3 replaced it in 1.18
+  ([current terms](#license)). Everyone is asked once to
   accept the new text, and **Accept turns on after you scroll to the end of the license**.
 - **A smaller download.** The Control-Shift-Escape helper is now its own 177 KB program instead of a second copy of
   the app: the installed app drops from 37 MB to 20 MB and the ZIP from 12 MB to 7.7 MB.
